@@ -29,17 +29,17 @@
     "url": "https://github.com/ZhnZhn/news-aggregator.git"
   },
   "dependencies": {
-    "@babel/runtime": "^7.29.16",
+    "@babel/runtime": "^7.29.17",
     "preact": "^11.3.0"
   },
   "devDependencies": {
-    "@babel/core": "^7.29.16",
-    "@babel/eslint-parser": "^7.29.13",
-    "@babel/plugin-transform-react-jsx": "^7.29.7",
-    "@babel/plugin-transform-runtime": "^7.29.7",
-    "@babel/preset-env": "^7.29.14",
-    "@babel/preset-react": "^7.29.7",
-    "@biomejs/biome": "^2.6.9",
+    "@babel/core": "^7.29.17",
+    "@babel/eslint-parser": "^7.29.17",
+    "@babel/plugin-transform-react-jsx": "^7.29.17",
+    "@babel/plugin-transform-runtime": "^7.29.17",
+    "@babel/preset-env": "^7.29.17",
+    "@babel/preset-react": "^7.29.17",
+    "@biomejs/biome": "^2.6.10",
     "@pmmmwh/react-refresh-webpack-plugin": "^0.6.3",
     "@rspack/cli": "^2.3.4",
     "@rspack/core": "^2.3.4",
